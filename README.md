@@ -2,6 +2,14 @@
 
 Node 24+ with no external dependencies.
 
+## Deployment
+
+Live API tool catalog: [https://alcovia-tools-api-abhinay.onrender.com/tools](https://alcovia-tools-api-abhinay.onrender.com/tools)
+
+Repository: [https://github.com/abhina-y/alcovia-tools-service](https://github.com/abhina-y/alcovia-tools-service)
+
+The live service is deployed on Render. Open the tool catalog link in a browser to view all eight model-facing tool definitions. Tool calls themselves require `POST` requests.
+
 ```sh
 npm start
 # service listens at http://localhost:3000 (set PORT to override)
