@@ -1,0 +1,21 @@
+# Runtime action audit log
+actions_log.jsonl
+
+# Node dependencies and diagnostics
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Local environment secrets
+.env
+.env.*
+!.env.example
+
+# Deployment/build archives
+*.zip
+
+# Editor and operating-system files
+.vscode/
+.DS_Store
+Thumbs.db
